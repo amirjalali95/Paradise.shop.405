@@ -3,94 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#183b35">
-  <meta name="description" content="راه‌های ارتباط با فروشگاه پارادایس">
-  <title>پارادایس | راه‌های ارتباطی</title>
+  <meta name="theme-color" content="#8a4c24">
+  <meta name="description" content="لوازم آرایشی پارادایس؛ راه‌های ارتباطی و سفارش">
+  <title>لوازم آرایشی پارادایس | خوش آمدید</title>
   <style>
-    :root { color-scheme: light; --green: #183b35; --gold: #c99b56; --ink: #26332f; --muted: #74807a; }
+    :root { color-scheme: light; --brown: #74401f; --gold: #c58a3d; --ink: #493328; --muted: #8a7465; --cream: #fffaf3; }
     * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 28px 16px; background: radial-gradient(circle at 50% 0, #e8eee8 0, #f5f4ef 52%, #eeece4 100%); color: var(--ink); font-family: Tahoma, Arial, sans-serif; }
-    .card { width: min(100%, 440px); overflow: hidden; border: 1px solid #e8e5dc; border-radius: 28px; background: #fff; box-shadow: 0 24px 70px #193b351a; text-align: center; }
-    .cover { height: 128px; background: linear-gradient(135deg, #173a34, #315c4d 62%, #b18b54); position: relative; }
-    .photo-wrap { width: 118px; height: 118px; margin: -59px auto 0; position: relative; border: 5px solid white; border-radius: 50%; overflow: hidden; background: #f0eee7; box-shadow: 0 5px 18px #183b3520; }
-    .photo-wrap img { width: 100%; height: 100%; object-fit: cover; display: none; }
-    .photo-fallback { height: 100%; display: grid; place-items: center; color: var(--green); font-size: 15px; line-height: 1.8; }
-    .content { padding: 12px 28px 30px; }
-    h1 { margin: 7px 0 5px; font-size: 27px; color: var(--green); }
-    .subtitle { margin: 0 0 22px; color: var(--muted); font-size: 14px; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 26px 15px; background: radial-gradient(ellipse at top, #f8e6d2 0, #f8f1e8 52%, #efe1d2 100%); color: var(--ink); font-family: Tahoma, Arial, sans-serif; }
+    .card { width: min(100%, 450px); overflow: hidden; border: 1px solid #ead8c3; border-radius: 28px; background: var(--cream); box-shadow: 0 22px 65px #74401f20; text-align: center; }
+    .top { padding: 17px 17px 0; background: linear-gradient(145deg, #f6e5d1, #fffaf3 70%); }
+    .logo-frame { width: 100%; aspect-ratio: 1.5 / 1; overflow: hidden; display: grid; place-items: center; border: 1px solid #e8cfaa; border-radius: 21px; background: #fff; box-shadow: 0 7px 22px #74401f14; }
+    .logo-frame img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
+    .content { padding: 22px 25px 27px; }
+    .welcome { margin: 0; color: var(--brown); font-size: 23px; line-height: 1.7; }
+    .welcome span { display: block; color: #a76b32; font-size: 18px; }
+    .instagram-top { display: inline-flex; align-items: center; gap: 7px; margin: 10px 0 19px; padding: 9px 16px; border: 1px solid #e8c99e; border-radius: 999px; background: #fff3e2; color: var(--brown); font-size: 15px; font-weight: bold; text-decoration: none; direction: ltr; }
     .details { display: grid; gap: 11px; text-align: right; }
-    .detail { display: flex; align-items: flex-start; gap: 12px; padding: 13px 14px; border: 1px solid #eeeee9; border-radius: 15px; background: #fbfbf9; }
-    .icon { width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center; border-radius: 11px; color: var(--green); background: #eaf0eb; font-size: 17px; }
-    .label { display: block; margin: 0 0 5px; color: var(--muted); font-size: 12px; }
-    .value, .value a { color: var(--ink); font-size: 14px; line-height: 1.8; text-decoration: none; overflow-wrap: anywhere; }
-    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 17px; }
-    .button { display: block; padding: 12px 10px; border-radius: 13px; background: var(--green); color: white; text-decoration: none; font-size: 14px; }
-    .button.secondary { background: #f2f0e9; color: var(--green); }
-    .qr-area { margin-top: 24px; padding-top: 21px; border-top: 1px solid #eeeee9; }
-    .qr-area h2 { margin: 0 0 5px; font-size: 15px; color: var(--green); }
+    .detail { display: flex; align-items: flex-start; gap: 12px; padding: 13px 14px; border: 1px solid #efdfcc; border-radius: 15px; background: #fff; }
+    .icon { width: 36px; height: 36px; flex: 0 0 36px; display: grid; place-items: center; border-radius: 12px; color: #8a4c24; background: #faeddb; font-size: 18px; }
+    .label { display: block; margin: 0 0 4px; color: var(--muted); font-size: 12px; }
+    .value, .value a { color: var(--ink); font-size: 14px; line-height: 1.9; text-decoration: none; overflow-wrap: anywhere; }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; }
+    .button { display: block; padding: 12px 9px; border: 1px solid #a96d37; border-radius: 13px; background: linear-gradient(135deg, #8b4e27, #b9783c); color: #fff; text-decoration: none; font-size: 13px; }
+    .button.secondary { border-color: #e4c9a7; background: #fff2df; color: var(--brown); }
+    .qr-area { margin-top: 22px; padding: 20px 10px 0; border-top: 1px solid #eddfcf; }
+    .qr-area h2 { margin: 0 0 5px; font-size: 15px; color: var(--brown); }
     .qr-area p { margin: 0 0 12px; color: var(--muted); font-size: 12px; line-height: 1.8; }
-    #qr { display: block; width: 168px; height: 168px; margin: 0 auto 10px; padding: 8px; border: 1px solid #eee; border-radius: 12px; background: white; }
-    .qr-link { color: var(--green); font-size: 12px; text-decoration: underline; }
-    footer { padding-top: 19px; color: #a1a7a1; font-size: 11px; }
-    @media (max-width: 380px) { .content { padding-inline: 18px; } }
+    #qr { display: block; width: 168px; height: 168px; margin: 0 auto 10px; padding: 8px; border: 1px solid #ead8c3; border-radius: 13px; background: white; }
+    .qr-link { color: var(--brown); font-size: 12px; text-decoration: underline; }
+    footer { padding-top: 18px; color: #a48d7b; font-size: 11px; }
+    @media (max-width: 380px) { .content { padding-inline: 17px; } .welcome { font-size: 21px; } }
   </style>
 </head>
 <body>
   <main class="card">
-    <div class="cover" aria-hidden="true"></div>
-    <div class="photo-wrap">
-      <img id="shop-photo" src="paradise.jpg" alt="عکس فروشگاه پارادایس">
-      <div id="photo-fallback" class="photo-fallback">عکس فروشگاه<br>اینجا نمایش داده می‌شود</div>
+    <div class="top">
+      <div class="logo-frame">
+        <img src="paradise.jpg" alt="لوگوی طلایی لوازم آرایشی پارادایس">
+      </div>
     </div>
     <div class="content">
-      <h1>پارادایس</h1>
-      <p class="subtitle">فروشگاه شما، با عشق و سلیقه</p>
+      <h1 class="welcome">به لوازم آرایشی پارادایس<span>خوش آمدید</span></h1>
+      <a class="instagram-top" href="https://instagram.com/Paradise.shop.405" target="_blank" rel="noopener" aria-label="صفحه اینستاگرام پارادایس">◎ &nbsp;@Paradise.shop.405</a>
 
       <section class="details" aria-label="اطلاعات تماس">
         <div class="detail">
-          <span class="icon" aria-hidden="true">◎</span>
-          <div><span class="label">اینستاگرام</span><span class="value"><a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank" rel="noopener">@YOUR_INSTAGRAM</a></span></div>
+          <span class="icon" aria-hidden="true">☎</span>
+          <div><span class="label">شماره تماس</span><span class="value"><a href="tel:+989354937641" dir="ltr">0935 493 7641</a></span></div>
         </div>
         <div class="detail">
           <span class="icon" aria-hidden="true">⌖</span>
-          <div><span class="label">آدرس</span><span class="value">آدرس فروشگاه را اینجا وارد کنید</span></div>
-        </div>
-        <div class="detail">
-          <span class="icon" aria-hidden="true">☎</span>
-          <div><span class="label">شماره تماس</span><span class="value"><a href="tel:+98XXXXXXXXXX">شماره تلفن را اینجا وارد کنید</a></span></div>
+          <div><span class="label">آدرس</span><span class="value">گیلان، رحیم‌آباد، بلوار معصومی</span></div>
         </div>
       </section>
 
       <div class="actions">
-        <a class="button" href="https://instagram.com/YOUR_INSTAGRAM" target="_blank" rel="noopener">مشاهده اینستاگرام</a>
-        <a class="button secondary" href="tel:+98XXXXXXXXXX">تماس با ما</a>
+        <a class="button" href="https://instagram.com/Paradise.shop.405" target="_blank" rel="noopener">مشاهده اینستاگرام</a>
+        <a class="button secondary" href="tel:+989354937641">تماس با ما</a>
       </div>
 
       <section class="qr-area" aria-label="کد QR صفحه">
         <h2>کد QR صفحه</h2>
-        <p>این کد را ذخیره یا چاپ کنید؛ با اسکن آن، همین صفحه باز می‌شود.</p>
+        <p>با اسکن این کد، صفحه‌ی اطلاعات و راه‌های ارتباطی پارادایس باز می‌شود.</p>
         <a id="qr-open" href="#" target="_blank" rel="noopener" aria-label="باز کردن تصویر کد QR">
-          <img id="qr" alt="کد QR راه‌های ارتباطی پارادایس">
+          <img id="qr" alt="کد QR لوازم آرایشی پارادایس">
         </a>
-        <a class="qr-link" id="page-link" href="#" target="_blank" rel="noopener">مشاهده نشانی ثابت صفحه</a>
+        <a class="qr-link" id="page-link" href="#" target="_blank" rel="noopener">نشانی ثابت صفحه</a>
       </section>
-      <footer>برای ارتباط و سفارش، از راه‌های بالا با ما در تماس باشید.</footer>
+      <footer>از همراهی شما سپاسگزاریم؛ خریدی زیبا و دلنشین برایتان آرزو می‌کنیم.</footer>
     </div>
   </main>
   <script>
-    // آدرس ثابت صفحه؛ اگر دامنه یا مسیر سایت تغییر کرد، این نشانی و QR چاپ‌شده هم باید عوض شود.
+    // تا وقتی نشانی صفحه ثابت بماند، همین QR چاپ‌شده هم کار می‌کند.
     const PAGE_URL = 'https://amirjalali95.github.io/Paradise.shop.405/';
     const qrUrl = 'https://api.qrserver.com/v1/create-qr-code/?size=360x360&format=png&data=' + encodeURIComponent(PAGE_URL);
     document.getElementById('qr').src = qrUrl;
     document.getElementById('qr-open').href = qrUrl;
     document.getElementById('page-link').href = PAGE_URL;
-
-    const photo = document.getElementById('shop-photo');
-    photo.addEventListener('load', () => {
-      photo.style.display = 'block';
-      document.getElementById('photo-fallback').style.display = 'none';
-    });
-    photo.addEventListener('error', () => { photo.style.display = 'none'; });
   </script>
 </body>
 </html>
